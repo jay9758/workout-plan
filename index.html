@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Workout Plan with Video Preview</title>
+  <style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #071023;
+    color: #e6eef8;
+  }
+  .card {
+    background: rgba(255,255,255,0.03);
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    margin: 20px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    table-layout: fixed; /* ensures all columns align evenly */
+  }
+  th, td {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    vertical-align: top; /* keeps cells aligned */
+  }
+  h2 {
+    margin: 0 0 12px;
+    font-size: 18px;
+  }
+  .video-box {
+    width: 100%;
+    aspect-ratio: 16/9; /* maintain video ratio */
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .day-section {
+    margin-bottom: 24px;
+  }
+  .day-section h3 {
+    margin: 12px 0 8px;
+    font-size: 16px;
+    color: #22c55e;
+  }
+  .container {
+    display: block;
+  }
+</style>
+
+</head>
+<body>
+  <div class="container">
+    <section class="card">
+      <h2>Workout Plan</h2>
+      
+      <div class="day-section">
+        <h3>Day 1 – Chest + Triceps</h3>
+        <table>
+          <thead><tr><th>Exercise</th><th>Reps</th><th>Rest</th><th>Video</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Push-ups (Standard)</td>
+              <td>15</td>
+              <td>30–45s</td>
+              <td><div class="video-box"><iframe src="https://www.youtube.com/embed/4Bc1tPaYkOo" allowfullscreen></iframe></div></td>
+            </tr>
+            <tr>
+              <td>Incline Push-ups</td>
+              <td>15</td>
+              <td>30–45s</td>
+              <td><div class="video-box"><iframe src="https://www.youtube.com/embed/Me9bHFAxnCs" allowfullscreen></iframe></div></td>
+            </tr>
+            <tr>
+              <td>Decline Push-ups</td>
+              <td>15</td>
+              <td>2 min</td>
+              <td><div class="video-box"><iframe src="https://www.youtube.com/embed/dcV-ATSeryA" allowfullscreen></iframe></div></td>
+            </tr>
+            <tr>
+              <td>Diamond Push-ups</td>
+              <td>15</td>
+              <td>30–45s</td>
+              <td><div class="video-box"><iframe src="https://www.youtube.com/embed/PPTj-MW2tcs" allowfullscreen></iframe></div></td>
+            </tr>
+            <tr>
+              <td>Overhead Dumbbell Extension</td>
+              <td>10–12</td>
+              <td>60s</td>
+              <td><div class="video-box"><iframe src="https://www.youtube.com/embed/b_r_LW4HEcM" allowfullscreen></iframe></div></td>
+            </tr>
+            <tr>
+              <td>Plank</td>
+              <td>30–40s</td>
+              <td>60s</td>
+              <td><div class="video-box"><iframe src="https://www.youtube.com/embed/xe2MXatLTUw" allowfullscreen></iframe></div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      
+      <div class="day-section">
+  <h3>Day 2 – Back + Biceps</h3>
+  <table>
+    <thead><tr><th>Exercise</th><th>Reps</th><th>Rest</th><th>Video</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Dumbbell Rows (one arm)</td>
+        <td>12/side</td>
+        <td>60s</td>
+        <td><div class="video-box"><iframe src="https://www.youtube.com/embed/yHqqGd0tXcw" allowfullscreen></iframe></div></td>
+      </tr>
+      <tr>
+        <td>Bicep Curls</td>
+        <td>12</td>
+        <td>60s</td>
+        <td><div class="video-box"><iframe src="https://www.youtube.com/embed/MKWBV29S6c0" allowfullscreen></iframe></div></td>
+      </tr>
+      <tr>
+        <td>Hammer Curls</td>
+        <td>12</td>
+        <td>60s</td>
+        <td><div class="video-box"><iframe src="https://www.youtube.com/embed/8H5oWMNWWeQ" allowfullscreen></iframe></div></td>
+      </tr>
+      <tr>
+        <td>Superman Hold</td>
+        <td>20–30s</td>
+        <td>45s</td>
+        <td><div class="video-box"><iframe src="https://www.youtube.com/embed/eKB5rv5c7FQ" allowfullscreen></iframe></div></td>
+      </tr>
+      <tr>
+        <td>Side Plank (each side)</td>
+        <td>20–30s</td>
+        <td>45s</td>
+        <td><div class="video-box"><iframe src="https://www.youtube.com/embed/wP7xBF-LZxs" allowfullscreen></iframe></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="day-section">
+  <h3>Day 3 – Shoulders + Core</h3>
+  <table>
+    <thead><tr><th>Exercise</th><th>Reps</th><th>Rest</th><th>Video</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Wall Push-ups</td>
+        <td>12</td>
+        <td>60s</td>
+        <td><div class="video-box"><iframe src="https://www.youtube.com/embed/dXYwYbE75Po" allowfullscreen></iframe></div></td>
+      </tr>
+      <tr>
+        <td>Pike Push-ups</td>
+        <td>12</td>
+        <td>60s</td>
+        <td><div class="video-box"><iframe src="https://www.youtube.com/embed/V6BtY3Lt0Ys" allowfullscreen></iframe></div></td>
+      </tr>
+      <tr>
+        <td>Lateral Raises</td>
+        <td>12–15</td>
+        <td>45s</td>
+        <td><div class="video-box"><iframe src="https://www.youtube.com/embed/Kl3LEzQ5Zqs" allowfullscreen></iframe></div></td>
+      </tr>
+      <tr>
+        <td>Dumbbell Shrugs</td>
+        <td>12–15</td>
+        <td>45s</td>
+        <td><div class="video-box"><iframe src="https://www.youtube.com/embed/rFsSeClGnNA" allowfullscreen></iframe></div></td>
+      </tr>
+      <tr>
+        <td>Bicycle Crunches</td>
+        <td>20 (10/side)</td>
+        <td>45s</td>
+        <td><div class="video-box"><iframe src="https://www.youtube.com/embed/_I2Fiy7ueNw" allowfullscreen></iframe></div></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+      <div class="day-section">
+  <h3>Day 4 – Arms (Biceps + Triceps + Forearms)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Exercise</th>
+        <th>Reps</th>
+        <th>Rest</th>
+        <th>Video</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Diamond Push-ups</td>
+        <td>12–15</td>
+        <td>45s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/PPTj-MW2tcs" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>Bicep Curls</td>
+        <td>10–12</td>
+        <td>60s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/MKWBV29S6c0" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>Hammer Curls</td>
+        <td>12</td>
+        <td>60s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/ZzJs4BLnhCw" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>Overhead Dumbbell Extension</td>
+        <td>12</td>
+        <td>60s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/b_r_LW4HEcM" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>Wrist Rotations with Dumbbells</td>
+        <td>15</td>
+        <td>45s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/wSwo6mKHgZI" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<div class="day-section">
+  <h3>Day 5 – Full Body + Power</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Exercise</th>
+        <th>Reps</th>
+        <th>Rest</th>
+        <th>Video</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Push-ups (max reps)</td>
+        <td>Until failure</td>
+        <td>90s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/4Bc1tPaYkOo" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>Dumbbell Rows</td>
+        <td>12</td>
+        <td>60s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/yHqqGd0tXcw" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>Lateral Raises</td>
+        <td>15</td>
+        <td>45s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/Kl3LEzQ5Zqs" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>Hammer Curls</td>
+        <td>12</td>
+        <td>60s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/ZzJs4BLnhCw" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>Plank + Shoulder Taps</td>
+        <td>30–40s</td>
+        <td>45s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/raj21-0U8MM" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>Finisher: Push-ups + Curls</td>
+        <td>5 push-ups + 5 curls</td>
+        <td>90s</td>
+        <td>
+          <div class="video-box">
+            <iframe src="https://www.youtube.com/embed/4Bc1tPaYkOo" allowfullscreen></iframe>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+
+    </section>
+  </div>
+</body>
+</html>
